@@ -1,0 +1,13 @@
+{
+  "name": "opus-sonnet-themes",
+  "owner": {
+    "name": "opus-sonnet"
+  },
+  "plugins": [
+    {
+      "name": "opus-sonnet",
+      "source": "./opus-sonnet",
+      "description": "Opus（深色）與 Sonnet（淺色）兩套主題"
+    }
+  ]
+}

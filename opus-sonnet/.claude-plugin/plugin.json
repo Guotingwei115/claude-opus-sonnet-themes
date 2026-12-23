@@ -1,0 +1,10 @@
+{
+  "name": "opus-sonnet",
+  "version": "0.3.0",
+  "description": "Claude 桌面版主題兩套：Opus（深色，指揮管風琴樂章）與 Sonnet（淺色，寫十四行詩）",
+  "author": {
+    "name": "opus-sonnet"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "types": "./types/index.d.ts"
+}
